@@ -1,0 +1,230 @@
+
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buku Tamu Digital | MAN 4 Jombang</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="brand-area">
+            <img src="./logo man.png.jpg"
+                 alt="Logo MAN 4 Jombang"
+                 class="logo-sekolah">
+
+            <div class="brand-text">
+                <h2>MAN 4 JOMBANG</h2>
+                <span>DIGITAL GUEST BOOK</span>
+            </div>
+        </div>
+
+        <span class="navbar-label">BUKU TAMU DIGITAL</span>
+    </header>
+
+    <main class="container">
+
+        <!-- SAMBUTAN -->
+        <section class="hero">
+            <p class="tag">✦ WELCOME TO OUR SCHOOL ✦</p>
+
+            <h1>Buku Tamu Digital</h1>
+
+            <p>
+                Selamat datang di MAN 4 Jombang.
+                Kami menyambut Anda dengan hangat.
+                Silakan isi formulir kunjungan untuk membantu
+                kami memberikan pelayanan terbaik kepada Anda.
+            </p>
+
+            <div class="hero-decoration">
+                MADRASAH ALIYAH NEGERI 4 JOMBANG
+            </div>
+        </section>
+
+        <!-- FORMULIR DAN INFORMASI -->
+        <section class="content">
+
+            <!-- FORMULIR -->
+            <div class="form-card">
+
+                <div class="section-heading">
+                    <span class="heading-icon">✦</span>
+                    <div>
+                        <h2>Formulir Pengunjung</h2>
+                        <p class="subtitle">
+                            Silakan lengkapi data kunjungan Anda.
+                        </p>
+                    </div>
+                </div>
+
+                <form id="guestForm">
+
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama"
+                           placeholder="Masukkan nama lengkap"
+                           required>
+
+                    <label for="instansi">Asal Instansi</label>
+                    <input type="text" id="instansi"
+                           placeholder="Nama instansi/sekolah"
+                           required>
+
+                    <label for="telepon">Nomor Telepon (Opsional)</label>
+                    <input type="tel" id="telepon"
+                           placeholder="Masukkan nomor telepon">
+
+                    <label for="tujuan">Tujuan Kunjungan</label>
+                    <select id="tujuan" required>
+                        <option value="">Pilih tujuan kunjungan</option>
+                        <option value="Keperluan Akademik">Keperluan Akademik</option>
+                        <option value="Urusan Administrasi">Urusan Administrasi</option>
+                        <option value="Kunjungan Kerja">Kunjungan Kerja</option>
+                        <option value="Keperluan Lainnya">Keperluan Lainnya</option>
+                    </select>
+
+                    <label for="bertemu">Bertemu Dengan</label>
+                    <input type="text" id="bertemu"
+                           placeholder="Nama guru atau staf">
+
+                    <label for="keterangan">Keterangan</label>
+                    <textarea id="keterangan" rows="3"
+                              placeholder="Keterangan tambahan"></textarea>
+
+                    <button type="submit" class="submit-button">
+                        Kirim Data Kunjungan →
+                    </button>
+
+                </form>
+
+                <p id="pesan" role="status"></p>
+            </div>
+
+            <!-- INFORMASI SEKOLAH -->
+            <aside class="info-card">
+
+                <div class="info-icon">✦</div>
+
+                <h2>Informasi Kunjungan</h2>
+
+                <p class="info-description">
+                    Terima kasih telah berkunjung.
+                    Mohon menjaga ketertiban dan mengikuti
+                    peraturan sekolah.
+                </p>
+
+                <div class="info-line"></div>
+
+                <!-- JAM PELAYANAN -->
+                <div class="info-group">
+                    <h3>◷ Jam Pelayanan</h3>
+                    <p>Senin - Kamis</p>
+                    <p>Sabtu - Minggu</p>
+                    <p class="highlight-text">07.00 - 16.00 WIB</p>
+                </div>
+
+                <div class="info-line"></div>
+
+                <!-- HARI LIBUR -->
+                <div class="info-group">
+                    <h3>▣ Informasi Hari Libur</h3>
+                    <p>Setiap hari Jumat sekolah libur.</p>
+                    <span class="holiday-badge">JUMAT - LIBUR</span>
+                </div>
+
+                <div class="info-line"></div>
+
+                <!-- ALAMAT -->
+                <div class="info-group">
+                    <h3>⌖ Alamat Sekolah</h3>
+
+                    <div class="alamat-sekolah">
+                        <img src="./lokasi.png.jpg"
+                             alt="Ikon lokasi"
+                             class="ikon-alamat">
+
+                        <p>
+                            Jl. KH. Bishri Syansuri No. 21,
+                            Denanyar, Kec. Jombang,
+                            Kabupaten Jombang, Jawa Timur.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="info-line"></div>
+
+                <!-- KONTAK -->
+                <div class="info-group">
+                    <h3>✉ Hubungi Kami</h3>
+
+                    <p class="contact-label">Telepon</p>
+                    <p>(0321) 866442</p>
+
+                    <p class="contact-label">Email</p>
+                    <p class="email-text">
+                        mandenanyar.jombang@gmail.com
+                    </p>
+                </div>
+
+            </aside>
+        </section>
+
+        <!-- DATA PENGUNJUNG -->
+        <section class="data-section">
+
+            <h2>Data Pengunjung</h2>
+
+            <p class="subtitle">
+                Daftar kunjungan yang telah tercatat
+                pada perangkat ini.
+            </p>
+
+            <div class="stats">
+                <div>
+                    <span>Total Pengunjung</span>
+                    <p>Jumlah kunjungan tercatat</p>
+                </div>
+                <strong id="total">0</strong>
+            </div>
+
+            <input type="search" id="cari"
+                   placeholder="Cari nama pengunjung...">
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nama</th>
+                            <th>Instansi</th>
+                            <th>Tujuan</th>
+                            <th>Waktu</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="daftarTamu"></tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-brand">MAN 4 JOMBANG</div>
+
+        <p>Buku Tamu Digital | © 2026 MAN 4 Jombang</p>
+
+        <p class="footer-note">
+            Terima kasih telah berkunjung ke sekolah kami.
+        </p>
+    </footer>
+
+</body>
+</html>
